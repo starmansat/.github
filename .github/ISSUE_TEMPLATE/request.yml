@@ -1,0 +1,26 @@
+name: Change request
+description: Propose a feature, an improvement, or a change to documentation or procedures.
+labels: ["type: enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is hard, slow or risky today, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How we will know it works
+      description: The check, test or measurement that shows the change did its job.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered

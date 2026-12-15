@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/starmansat/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately. Do not open an issue.
+  - name: Talk to us about a mission
+    url: https://starmansat.github.io/contact/
+    about: A 30-minute call is enough to see if we can help.

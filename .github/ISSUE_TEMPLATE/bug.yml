@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is broken or behaves differently from what the documentation says.
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, including the exact error message or a screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The shortest set of steps, with the inputs you used. Remove credentials and client data.
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v1.4.2 or 24a5322
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Operational impact
+      description: How much does this get in the way of the work?
+      options:
+        - Blocks operations or a delivery
+        - Has a workaround
+        - Minor or cosmetic
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, browser, runtime versions, or the deployment where you saw it.
